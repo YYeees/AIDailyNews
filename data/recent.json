@@ -2,25 +2,25 @@
   "items": [
     {
       "person": "Simon Willison",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "date": "2026-11-28",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "date": "2026-11-29",
       "source_type": "blog",
-      "summary": "Simon Willison发现2026年下半年的新模型写代码画图已经很好用，比如让Gemini 4 Neon写一张1970年代风格的SVG海报，几轮修改后就很像样。关键好处是图是代码定义的，文字、元素都能直接改，不像图像模型那样只能整张重来。如果你常需要做图表、示意图或海报，这篇会改变你选工具的思路。",
+      "summary": "Simon Willison第二次上Lenny的播客，聊过去一年编码agent把软件工程改成了什么样。他的看法是只有敲代码这一项在消失，判断做什么、怎么权衡、怎么保证安全这些工程师的责任还在，正因为有这些功底他才用得快。文章附了带时间点的话题索引，可以直接挑感兴趣的段落听。",
       "is_new": true,
       "tracks": [
         {
           "track": "ai",
           "tier": "high",
-          "reason": "讲清楚了用大模型写代码来生成海报、图表、游戏素材为什么比专门的图像模型更好改，有具体实例，直接影响日常怎么用AI做设计。"
+          "reason": "Simon谈过去一年编码agent如何改变软件工程，面向工程师且好懂，附话题索引方便挑着看"
         }
       ]
     },
     {
       "person": "Simon Willison",
-      "title": "datasette-charts-pie 0.1a0",
-      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-      "date": "2026-11-28",
+      "title": "sqlite-utils 4.2.2",
+      "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "date": "2026-11-29",
       "source_type": "blog",
       "summary": null,
       "is_new": true,
@@ -28,7 +28,23 @@
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "作者自己维护的datasette小插件的首个预发布版本，与AI无关。"
+          "reason": "作者自己维护的小工具版本更新日志，与AI实操无关"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "date": "2026-11-28",
+      "source_type": "blog",
+      "summary": "Simon Willison发现2026年下半年的新模型写代码画图已经很好用，比如让Gemini 4 Neon写一张1970年代风格的SVG海报，几轮修改后就很像样。关键好处是图是代码定义的，文字、元素都能直接改，不像图像模型那样只能整张重来。如果你常需要做图表、示意图或海报，这篇会改变你选工具的思路。",
+      "is_new": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "讲清楚了用大模型写代码来生成海报、图表、游戏素材为什么比专门的图像模型更好改，有具体实例，直接影响日常怎么用AI做设计。"
         }
       ]
     },
@@ -39,28 +55,12 @@
       "date": "2026-11-28",
       "source_type": "blog",
       "summary": "这期AI新闻简报把重点放在编程训练数据这门生意上，有好几家成立一年左右的公司，每年从前沿模型公司手里拿到约一亿美元的数据合同。配套播客请来G2i的CEO，讲工程师怎么设计任务、选起始数据、写验证器给结果打分，以及模型公司什么时候愿意多花钱买对手买不到的数据。想知道模型是怎么被训练出编程能力的，可以点开听听。",
-      "is_new": true,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AINews日报，主打编程训练数据市场的行业叙事，偏宏观，实操价值有限。"
-        }
-      ]
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette-charts 0.4a0",
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "date": "2026-11-27",
-      "source_type": "blog",
-      "summary": "Simon Willison更新了他的图表插件datasette-charts，并给它做了一个官网，有写插件的教程和图表样例库。这次改动的起因是他让Claude Opus 5.5随手写了个实验插件来试用接口，结果暴露出一堆不好用的地方。想看看怎么让AI帮你检验自己的设计，可以看看这个例子。",
       "is_new": false,
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "作者自己维护的小工具版本更新，但提到让Claude Opus 5.5试用插件接口来发现设计问题"
+          "reason": "AINews日报，主打编程训练数据市场的行业叙事，偏宏观，实操价值有限。"
         }
       ]
     },
@@ -221,38 +221,6 @@
           "track": "ai",
           "tier": "medium",
           "reason": "DeepMind研究成果，用agent团队加形式化验证优化量子算法，偏研究门槛较高"
-        }
-      ]
-    },
-    {
-      "person": "Anthropic",
-      "title": "Working with AI",
-      "link": "https://www.anthropic.com/research/working-with-ai",
-      "date": "2026-11-23",
-      "source_type": "blog",
-      "summary": "Anthropic访谈了58家用Claude的公司，看AI到底怎么改变工作。结论是真正因AI裁员的很少，但招人变少了，而且最有价值的用法往往是重新组织工作方式，而不是单纯省钱。想知道企业里AI落地卡在哪，这篇可以看看。",
-      "is_new": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Anthropic访谈企业客户的研究报告，宏观叙事偏多，对日常用法的直接帮助有限"
-        }
-      ]
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "How to design an agent harness",
-      "link": "https://www.youtube.com/shorts/LrJ4RYRQSpk",
-      "date": "2026-11-22",
-      "source_type": "youtube",
-      "summary": "Greg Isenberg访谈Gamma的联合创始人，聊agent外壳以及围绕它的创业机会。Gamma今年把产品重做成一个创作型agent，做一份演示稿背后要调用大约二十个模型。偏访谈，适合想看产品怎么落地的人。",
-      "is_new": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "按正文判断，偏观点或推广或需背景"
         }
       ]
     }
