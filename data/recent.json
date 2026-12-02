@@ -1,13 +1,133 @@
 {
   "items": [
     {
+      "person": "Latent Space",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "link": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "date": "2026-12-02",
+      "source_type": "blog",
+      "summary": "Amazon在re:Invent上发布了开源权重模型Ergo，总参数1.1T，上下文最长1M。第三方评测里它是美国开源模型中得分最高的，但完成同样任务要多用十几倍的输出。价格和速度也是卖点，想跟进开源模型格局的人值得看。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "新开源权重模型发布，讲清规格和价格并给出对比"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "link": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "date": "2026-12-01",
+      "source_type": "blog",
+      "summary": null,
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "无实质关联"
+        }
+      ]
+    },
+    {
+      "person": "Lex Fridman",
+      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+      "link": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
+      "date": "2026-12-01",
+      "source_type": "podcast",
+      "summary": "Lex Fridman采访了写出AI 2027的Daniel Kokotajlo，聊超级智能AI可能怎样发展，以及对人类文明意味着什么。偏宏观情景推演，想了解AI风险讨论的人可以听。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "关于超级智能风险的宏观访谈"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "ty 1.0",
+      "link": "https://simonwillison.net/2026/Dec/1/ty/",
+      "date": "2026-12-01",
+      "source_type": "blog",
+      "summary": null,
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "无实质关联"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "date": "2026-12-01",
+      "source_type": "blog",
+      "summary": null,
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "协议更新，与AI无关"
+        }
+      ]
+    },
+    {
+      "person": "Google",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "date": "2026-12-01",
+      "source_type": "blog",
+      "summary": "Google给Antigravity加了一组科研文献定制功能，能把论文变成数据集，并生成经过引用核验的稿件。主要面向做科研的人。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Google工具新定制，偏科研用途"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Quoting Josh Dunsterville",
+      "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "date": "2026-12-01",
+      "source_type": "blog",
+      "summary": null,
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "段子"
+        }
+      ]
+    },
+    {
       "person": "Ethan Mollick",
       "title": "The Organizational AI Gap",
       "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
       "date": "2026-11-30",
       "source_type": "blog",
       "summary": null,
-      "is_new": true,
+      "is_new": false,
+      "paywalled": false,
       "tracks": [
         {
           "track": "ai",
@@ -23,28 +143,13 @@
       "date": "2026-11-30",
       "source_type": "blog",
       "summary": null,
-      "is_new": true,
+      "is_new": false,
+      "paywalled": false,
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
           "reason": "AI行业宏观叙事与投资视角"
-        }
-      ]
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Week Progress",
-      "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
-      "date": "2026-11-30",
-      "source_type": "blog",
-      "summary": "Simon Willison做了个很小的网页工具，用来看自己这一周的Claude Code额度用了多少。他的额度每周三上午11点重置，而Claude Code只显示百分比，所以他把进度和时间对照起来画出来。如果你也经常担心额度花得太快，这个思路可以借来用。",
-      "is_new": true,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己的小工具，用来可视化Claude Code额度用量，偏轻"
         }
       ]
     },
@@ -55,7 +160,8 @@
       "date": "2026-11-30",
       "source_type": "youtube",
       "summary": null,
-      "is_new": true,
+      "is_new": false,
+      "paywalled": false,
       "tracks": [
         {
           "track": "ai",
@@ -72,6 +178,7 @@
       "source_type": "blog",
       "summary": "Simon Willison第二次上Lenny的播客，聊过去一年编码agent把软件工程改成了什么样。他的看法是只有敲代码这一项在消失，判断做什么、怎么权衡、怎么保证安全这些工程师的责任还在，正因为有这些功底他才用得快。文章附了带时间点的话题索引，可以直接挑感兴趣的段落听。",
       "is_new": false,
+      "paywalled": false,
       "tracks": [
         {
           "track": "ai",
@@ -88,6 +195,7 @@
       "source_type": "blog",
       "summary": "Simon Willison发现2026年下半年的新模型写代码画图已经很好用，比如让Gemini 4 Neon写一张1970年代风格的SVG海报，几轮修改后就很像样。关键好处是图是代码定义的，文字、元素都能直接改，不像图像模型那样只能整张重来。如果你常需要做图表、示意图或海报，这篇会改变你选工具的思路。",
       "is_new": false,
+      "paywalled": false,
       "tracks": [
         {
           "track": "ai",
@@ -104,6 +212,7 @@
       "source_type": "blog",
       "summary": "这期AI新闻简报把重点放在编程训练数据这门生意上，有好几家成立一年左右的公司，每年从前沿模型公司手里拿到约一亿美元的数据合同。配套播客请来G2i的CEO，讲工程师怎么设计任务、选起始数据、写验证器给结果打分，以及模型公司什么时候愿意多花钱买对手买不到的数据。想知道模型是怎么被训练出编程能力的，可以点开听听。",
       "is_new": false,
+      "paywalled": false,
       "tracks": [
         {
           "track": "ai",
@@ -120,6 +229,7 @@
       "source_type": "blog",
       "summary": "Thariq Shihipar聊用编程agent以后，软件可以便宜到成批生产，同时人反而有更多时间把一件东西做得顺手。他用自己做的格斗游戏和Mac工具举例，讲他对agent看法的改变。关心怎么和agent共同做东西的人值得听。",
       "is_new": false,
+      "paywalled": false,
       "tracks": [
         {
           "track": "ai",
@@ -136,6 +246,7 @@
       "source_type": "blog",
       "summary": "这期AINews汇总了十一月AI辅助数学研究的进展，包括矩阵乘法指数的新结论和几份证明。文中也提到有论文因符号错误被撤回，说明论文数量会掩盖质量问题。同时预告了Thariq转去OpenAI的访谈。",
       "is_new": false,
+      "paywalled": false,
       "tracks": [
         {
           "track": "ai",
@@ -152,43 +263,12 @@
       "source_type": "blog",
       "summary": "这期AINews的主题是谷歌Gemini 4系列，尤其是Neon在榜单和实际使用中口碑很好，大家开始重新看待谷歌作为前沿模型厂商的地位。内容以社区反应汇总为主。想快速了解最近模型格局的人可以扫一眼。",
       "is_new": false,
+      "paywalled": false,
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
           "reason": "模型发布周报，Gemini 4系列表现受关注，偏新闻汇总"
-        }
-      ]
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Three LLM inflection points in twelve months",
-      "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-      "date": "2026-11-24",
-      "source_type": "blog",
-      "summary": "Simon Willison回顾过去十二个月里LLM和编程agent的三次关键跃迁，从去年十一月编程agent开始可靠，到今年模型能围绕目标自己坚持做完。他认为只要能把软件描述清楚，现在的模型往往就能做出来，自己很可能不会再回去手写大部分代码。想看懂这一年变化脉络的人值得读。",
-      "is_new": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "一线从业者对过去一年LLM和编程agent三次能力跃迁的系统回顾"
-        }
-      ]
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "5 ways to get the most out of Gemini 4 Neon",
-      "link": "https://www.youtube.com/shorts/dk8vltIu_6k",
-      "date": "2026-11-24",
-      "source_type": "youtube",
-      "summary": "Greg Isenberg上手测了Google新发布的Gemini 4 Neon，讲了社区做出的作品和五种用法。最后还坦白说了几个缺点，比如回答太简短、命名容易混淆。想快速知道这个新模型值不值得试的人可以看。",
-      "is_new": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "新模型上手介绍，偏推广与演示"
         }
       ]
     }
