@@ -1,13 +1,166 @@
 {
   "items": [
     {
+      "person": "Latent Space",
+      "title": "The Case for AI Systems Engineering",
+      "link": "https://latent.space/p/aisys/",
+      "date": "2026-12-06",
+      "source_type": "blog",
+      "summary": "这是swyx在AI工程师大会上的演讲文字版，他对满天吹捧的AI工程话题有些厌倦，想从系统工程的角度讲讲AI工程。他认为AI带来的生产力确实在出现，比如模型实验室的人均收入翻了三倍。想听听较冷静的行业判断可以读。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "swyx的AI工程长文，偏观点与方法论"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "date": "2026-12-06",
+      "source_type": "blog",
+      "summary": null,
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Datasette应用演示视频，与AI无关"
+        }
+      ]
+    },
+    {
+      "person": "Latent Space",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "date": "2026-12-06",
+      "source_type": "blog",
+      "summary": "这期节目请alphaXiv团队聊他们今年最想回头读的论文。话题包括递归语言模型、自蒸馏和更快的推理，每个人给出了自己的推荐。想找论文阅读清单的人可以收藏。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "年度论文推荐，偏研究层面，门槛较高"
+        }
+      ]
+    },
+    {
+      "person": "Anthropic",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "date": "2026-12-05",
+      "source_type": "blog",
+      "summary": "Anthropic和OpenAI联合发声明，说双方在测试未发布模型时各自发现了互联网加密算法里的数学弱点。声明强调这些不影响现行的后量子标准，也不构成眼前威胁，已经报告给美国政府。想知道AI在安全领域发现了什么可以看看。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "官方联合声明，新闻性质"
+        }
+      ]
+    },
+    {
+      "person": "Latent Space",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "date": "2026-12-04",
+      "source_type": "blog",
+      "summary": "这期节目采访Ode的技术负责人，这家公司拿到Anthropic等投资的十五亿美元，想用AI做服务外包。他们聊了代码变便宜以后怎么选项目、怎么保持小团队和怎么定价。关心AI怎么改变软件服务行业的人可以听。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "讲AI服务公司的商业模式，偏行业叙事"
+        }
+      ]
+    },
+    {
+      "person": "Andrew Ng",
+      "title": "Introducing Practice Build: Our answer to the shortcomings of chatbots for learning",
+      "link": "https://www.deeplearning.ai/the-batch/introducing-practice-build-our-answer-to-the-shortcomings-of-chatbots-for-learning",
+      "date": "2026-12-04",
+      "source_type": "blog",
+      "summary": "吴恩达介绍DeepLearning.AI新上线的课程，教你用大约一小时搭一个agent harness，也就是包在大模型外面提供上下文、工具和护栏的那层代码。课程里有个练习环境，一边让你让编程agent动手搭，一边有AI向导在旁边提示。想入门agent搭建可以试试。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "推广自家agent harness课程，创作者自己的项目介绍"
+        }
+      ]
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "date": "2026-12-04",
+      "source_type": "blog",
+      "summary": "这是一期AI新闻简报，主要讲Cognition和Baseten两家公司各自拿到数十亿美元融资。Cognition称其年化收入已超过十四亿美元。想快速了解行业资本动向可以扫一眼。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "AI行业融资新闻简报，偏宏观"
+        }
+      ]
+    },
+    {
+      "person": "Latent Space",
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "link": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "date": "2026-12-04",
+      "source_type": "blog",
+      "summary": "这期节目聊一个能加入Slack讨论和会议的AI机器人，嘉宾分享了他用它直接回答新人入职问题的经历。重点是机器人从回答问题走到参与会议和跟进工作。想看团队里AI助手能做到什么程度可以点开。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Grok Bot的企业协作实战，偏演示性质"
+        }
+      ]
+    },
+    {
+      "person": "Anthropic",
+      "title": "Measuring model capabilities for pacing the frontier",
+      "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "date": "2026-12-04",
+      "source_type": "blog",
+      "summary": "Anthropic的联合创始人Kaplan公布了公司的预训练损失曲线，并讨论用损失来衡量前沿模型进展的好处和局限。他的核心观点是单看损失不够，要配合别的能力指标一起看。想了解各家实验室怎么给模型进展设“刹车线”的话可以读。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Anthropic公布预训练损失曲线，偏研究层面，门槛较高"
+        }
+      ]
+    },
+    {
       "person": "Greg Isenberg",
       "title": "Voice AI is getting too good",
       "link": "https://www.youtube.com/watch?v=fEq_UxAnMVg",
       "date": "2026-12-03",
       "source_type": "youtube",
       "summary": "Greg讨论语音AI已经好到什么程度，并给出了Google几款实时语音和翻译模型的试用链接。内容偏创业点子角度，适合想找语音AI切入点的人。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -24,7 +177,7 @@
       "date": "2026-12-03",
       "source_type": "blog",
       "summary": "美国国安局要求国家安全系统立刻加速迁移到抗量子密码，起因是前沿AI实验室私下披露了一些密码学发现。文章梳理了这几天的时间线，还提到各大公司联合表态，以及官方认为风险暂时还不到紧急的程度。想弄清这件事前后经过的话，这篇一次讲完。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -35,30 +188,13 @@
       ]
     },
     {
-      "person": "Simon Willison",
-      "title": "Quoting Matthew Prince",
-      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "date": "2026-12-03",
-      "source_type": "blog",
-      "summary": "Simon转引Cloudflare的CEO的话，说这次抗量子密码迁移的警告很重要，不要忽视，但细节暂时还不能公开。它是理解当天密码学警报的一手背景。",
-      "is_new": true,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "转引一句话，信息量有限但关联当天热点"
-        }
-      ]
-    },
-    {
       "person": "Anthropic",
       "title": "Looking back on the 2026 midterms",
       "link": "https://www.anthropic.com/research/2026-midterms",
       "date": "2026-12-03",
       "source_type": "blog",
       "summary": "Anthropic回顾了美国中期选举期间大家怎么用Claude，选举日当天大约一成对话和政治有关。多数人是来查投票信息，而在法官选举这类冷门选项上，更多人会请Claude帮忙权衡该投谁。想知道AI在公共事务里被怎么用，可以点开看。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -69,47 +205,13 @@
       ]
     },
     {
-      "person": "Simon Willison",
-      "title": "Datasette Charts: Datasette Advent Day 2",
-      "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-      "date": "2026-12-02",
-      "source_type": "blog",
-      "summary": null,
-      "is_new": true,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Datasette插件介绍，与AI关系不大"
-        }
-      ]
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette 1.0a47",
-      "link": "https://simonwillison.net/2026/Dec/2/datasette/",
-      "date": "2026-12-02",
-      "source_type": "blog",
-      "summary": null,
-      "is_new": true,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的小工具版本更新日志"
-        }
-      ]
-    },
-    {
       "person": "OpenAI",
       "title": "The demand for frontier intelligence",
       "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "date": "2026-12-02",
       "source_type": "blog",
       "summary": "OpenAI经济研究团队分析企业怎么用最强的推理模型，发现企业对它的请求量在几个月里涨了三倍多。工程和IT这类技术岗位用得最多，而基准测试进步越大的部门，用量涨得越快，但两者关系并不强。适合想了解企业到底在怎么用AI的人快速翻一下。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -143,7 +245,7 @@
       "date": "2026-12-02",
       "source_type": "blog",
       "summary": "OpenAI把主动式助手dots开放给全球ChatGPT Plus用户，它会长期记住你的偏好，在你开口之前就发现问题，比如账单涨价、商品降价可以申请退款。可以在ChatGPT、Slack里聊，也能通过iMessage联系，重要操作需要你批准。想知道AI助手往主动方向走到哪一步，可以点开看看。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -160,7 +262,7 @@
       "date": "2026-12-02",
       "source_type": "blog",
       "summary": "亚马逊、Anthropic、苹果、谷歌、微软、OpenAI等八家公司联合发声，支持美国政府要求尽快迁移到抗量子密码标准。内容很短，核心就是呼吁各机构加速换掉现有的加密算法。结合同日AI实验室私下披露密码学发现的传闻，这件事值得留意后续。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -177,7 +279,7 @@
       "date": "2026-12-02",
       "source_type": "blog",
       "summary": "Anthropic调查了大约2000位Claude用户，看他们的使用方式和生活状态有什么关系。结果是怎么用比用多少更重要，带着明确目的去用的人，状态往往更好。如果你在想自己和AI该保持什么距离，这篇可以对照着看。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -269,57 +371,6 @@
           "track": "ai",
           "tier": "medium",
           "reason": "开源商业模式讨论，沾AI但偏创业"
-        }
-      ]
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "date": "2026-11-29",
-      "source_type": "blog",
-      "summary": "Simon Willison第二次上Lenny的播客，聊过去一年编码agent把软件工程改成了什么样。他的看法是只有敲代码这一项在消失，判断做什么、怎么权衡、怎么保证安全这些工程师的责任还在，正因为有这些功底他才用得快。文章附了带时间点的话题索引，可以直接挑感兴趣的段落听。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "Simon谈过去一年编码agent如何改变软件工程，面向工程师且好懂，附话题索引方便挑着看"
-        }
-      ]
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "date": "2026-11-28",
-      "source_type": "blog",
-      "summary": "Simon Willison发现2026年下半年的新模型写代码画图已经很好用，比如让Gemini 4 Neon写一张1970年代风格的SVG海报，几轮修改后就很像样。关键好处是图是代码定义的，文字、元素都能直接改，不像图像模型那样只能整张重来。如果你常需要做图表、示意图或海报，这篇会改变你选工具的思路。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "讲清楚了用大模型写代码来生成海报、图表、游戏素材为什么比专门的图像模型更好改，有具体实例，直接影响日常怎么用AI做设计。"
-        }
-      ]
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] Inside the exploding Coding Data Market",
-      "link": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
-      "date": "2026-11-28",
-      "source_type": "blog",
-      "summary": "这期AI新闻简报把重点放在编程训练数据这门生意上，有好几家成立一年左右的公司，每年从前沿模型公司手里拿到约一亿美元的数据合同。配套播客请来G2i的CEO，讲工程师怎么设计任务、选起始数据、写验证器给结果打分，以及模型公司什么时候愿意多花钱买对手买不到的数据。想知道模型是怎么被训练出编程能力的，可以点开听听。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AINews日报，主打编程训练数据市场的行业叙事，偏宏观，实操价值有限。"
         }
       ]
     }
