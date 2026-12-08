@@ -1,13 +1,64 @@
 {
   "items": [
     {
+      "person": "Simon Willison",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "date": "2026-12-07",
+      "source_type": "blog",
+      "summary": "Cohere发布了新的语音转写模型Transcribe 2，分完整版和轻量版，都是Apache 2.0开源。Simon Willison在手机上远程指挥电脑里的Claude Code，当天就做出了一个能上传音频、也能实时转写的网页应用。想看看用手机驱动编码agent、一上午做完一个小工具是什么体验，可以点开看。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "新语音转写模型发布加上用手机远程操控Claude Code做出应用的实战，偏演示性质"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "date": "2026-12-07",
+      "source_type": "blog",
+      "summary": "Simon Willison转介了一份清单，专门列出Claude生成界面时常见的套路痕迹，比如页面顶部那种全大写的小标题、给每个工具都加一句“文件只在本地处理”。这份清单可以直接贴给agent，让它对自己做的页面查一遍。如果你常用AI做界面，值得拿来对照一下自己的作品。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "实用的小技巧，用清单审查AI生成界面的套路痕迹，但篇幅短，主要是转介绍"
+        }
+      ]
+    },
+    {
+      "person": "Anthropic",
+      "title": "Can coding agents accelerate social science?",
+      "link": "https://www.anthropic.com/research/social-science-rct",
+      "date": "2026-12-07",
+      "source_type": "blog",
+      "summary": "Anthropic做了一次随机对照实验，给400位社会科学研究者免费用Claude Code，跟踪了半年。结果是他们多开了14%的实证项目，但论文提交和发表的数量并没有变多，研究者自己说瓶颈在数据和写作，不在写代码。想知道编码agent在科研里到底帮了多少，这篇是少见的有对照组的实测。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "Anthropic发布的随机对照实验，讲编码agent对科研产出的影响，偏研究报告，对日常用法的指导有限"
+        }
+      ]
+    },
+    {
       "person": "Latent Space",
       "title": "The Case for AI Systems Engineering",
       "link": "https://latent.space/p/aisys/",
       "date": "2026-12-06",
       "source_type": "blog",
       "summary": "这是swyx在AI工程师大会上的演讲文字版，他对满天吹捧的AI工程话题有些厌倦，想从系统工程的角度讲讲AI工程。他认为AI带来的生产力确实在出现，比如模型实验室的人均收入翻了三倍。想听听较冷静的行业判断可以读。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -18,30 +69,13 @@
       ]
     },
     {
-      "person": "Simon Willison",
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-      "date": "2026-12-06",
-      "source_type": "blog",
-      "summary": null,
-      "is_new": true,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Datasette应用演示视频，与AI无关"
-        }
-      ]
-    },
-    {
       "person": "Latent Space",
       "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
       "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
       "date": "2026-12-06",
       "source_type": "blog",
       "summary": "这期节目请alphaXiv团队聊他们今年最想回头读的论文。话题包括递归语言模型、自蒸馏和更快的推理，每个人给出了自己的推荐。想找论文阅读清单的人可以收藏。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -58,7 +92,7 @@
       "date": "2026-12-05",
       "source_type": "blog",
       "summary": "Anthropic和OpenAI联合发声明，说双方在测试未发布模型时各自发现了互联网加密算法里的数学弱点。声明强调这些不影响现行的后量子标准，也不构成眼前威胁，已经报告给美国政府。想知道AI在安全领域发现了什么可以看看。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -75,7 +109,7 @@
       "date": "2026-12-04",
       "source_type": "blog",
       "summary": "这期节目采访Ode的技术负责人，这家公司拿到Anthropic等投资的十五亿美元，想用AI做服务外包。他们聊了代码变便宜以后怎么选项目、怎么保持小团队和怎么定价。关心AI怎么改变软件服务行业的人可以听。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -92,7 +126,7 @@
       "date": "2026-12-04",
       "source_type": "blog",
       "summary": "吴恩达介绍DeepLearning.AI新上线的课程，教你用大约一小时搭一个agent harness，也就是包在大模型外面提供上下文、工具和护栏的那层代码。课程里有个练习环境，一边让你让编程agent动手搭，一边有AI向导在旁边提示。想入门agent搭建可以试试。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -109,7 +143,7 @@
       "date": "2026-12-04",
       "source_type": "blog",
       "summary": "这是一期AI新闻简报，主要讲Cognition和Baseten两家公司各自拿到数十亿美元融资。Cognition称其年化收入已超过十四亿美元。想快速了解行业资本动向可以扫一眼。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -126,7 +160,7 @@
       "date": "2026-12-04",
       "source_type": "blog",
       "summary": "这期节目聊一个能加入Slack讨论和会议的AI机器人，嘉宾分享了他用它直接回答新人入职问题的经历。重点是机器人从回答问题走到参与会议和跟进工作。想看团队里AI助手能做到什么程度可以点开。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -143,7 +177,7 @@
       "date": "2026-12-04",
       "source_type": "blog",
       "summary": "Anthropic的联合创始人Kaplan公布了公司的预训练损失曲线，并讨论用损失来衡量前沿模型进展的好处和局限。他的核心观点是单看损失不够，要配合别的能力指标一起看。想了解各家实验室怎么给模型进展设“刹车线”的话可以读。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -320,57 +354,6 @@
           "track": "ai",
           "tier": "medium",
           "reason": "Google工具新定制，偏科研用途"
-        }
-      ]
-    },
-    {
-      "person": "Ethan Mollick",
-      "title": "The Organizational AI Gap",
-      "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-      "date": "2026-11-30",
-      "source_type": "blog",
-      "summary": null,
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Mollick谈组织如何用好AI，宏观偏管理，实操性有限"
-        }
-      ]
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-      "link": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
-      "date": "2026-11-30",
-      "source_type": "blog",
-      "summary": null,
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AI行业宏观叙事与投资视角"
-        }
-      ]
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Open Source + AI is Creating Millionaires",
-      "link": "https://www.youtube.com/watch?v=MVUWsJIktdA",
-      "date": "2026-11-30",
-      "source_type": "youtube",
-      "summary": null,
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "开源商业模式讨论，沾AI但偏创业"
         }
       ]
     }
