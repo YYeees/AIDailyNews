@@ -1,13 +1,183 @@
 {
   "items": [
     {
+      "person": "Latent Space",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "link": "https://latent.space/p/databricks-unity-ontology/",
+      "date": "2026-12-18",
+      "source_type": "blog",
+      "summary": "Databricks把给企业AI助手提供背景知识的Unity Ontology开源了，同时拿到四十亿美元融资。文章讲了它怎么让AI助手理解公司业务，以及这块“上下文层”现在为什么成了各家争夺的地方。适合了解企业AI的走向。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "企业数据平台动态，偏行业新闻"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Quoting Hang Xu",
+      "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "date": "2026-12-18",
+      "source_type": "blog",
+      "summary": "Simon Willison引用了一位设计师的观察，AI工具是先给你一个大而全的东西，再让你一点点删减，设计师从“搭建者”变成“删减者”。配的那张梗图很准确地画出了用编程agent干活的感觉。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "一条关于AI设计工具改变工作方式的引用"
+        }
+      ]
+    },
+    {
+      "person": "OpenAI",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "date": "2026-12-18",
+      "source_type": "blog",
+      "summary": "OpenAI讲了ChatGPT怎么让模型为每个回答现场生成专属界面，比如图表和可交互控件。做法是让模型输出熟悉的写法，服务端编译，客户端在沙箱里运行，一边生成一边就能操作。做AI产品的人可以看看它怎么把界面也交给模型。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "ChatGPT界面生成的工程实现，需要一定技术背景"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "llm-openai-via-codex 0.1a1",
+      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "date": "2026-12-18",
+      "source_type": "blog",
+      "summary": null,
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己维护的小工具版本更新日志"
+        }
+      ]
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "link": "https://latent.space/p/ainews-claude-conjectures/",
+      "date": "2026-12-18",
+      "source_type": "blog",
+      "summary": "Anthropic推出Claude Conjectures，让大量AI代理在生物数据里提出研究假设，再层层筛选，最后留下两百多条交给科学家验证。文中最有意思的是，一个还没发布的新模型单独跑一天，产出比一百个旧代理还多。想看AI做科研到了哪一步可以读。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "AI用于科学研究的趋势新闻，偏宏观，与日常用AI关系不大"
+        }
+      ]
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "My Grok Bot finds me Business Ideas 24/7",
+      "link": "https://www.youtube.com/shorts/J5f6LL-drc0",
+      "date": "2026-12-18",
+      "source_type": "youtube",
+      "summary": "Alex Finn向Greg Isenberg展示一个由他的AI代理自己搭建、推广并不断改进的目录网站，据说上个月赚了一千多美元。属于有趣的案例展示，具体含金量要自己判断。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "创作者案例推广，偏轻量"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Quoting Gilad Edelman",
+      "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "date": "2026-12-18",
+      "source_type": "blog",
+      "summary": "Simon Willison引用了《大西洋月刊》一段话，讲真正自己一字一句写作的人，会因为有人拿ChatGPT刷出光鲜的空洞文字而丢掉机会，读者对文学把关人的信任也会受损。这是在谈AI时代写作的诚信问题，很短，几十秒能读完。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "AI写作冒充与文学圈信任的评论引用"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "UK mountains in the Grand Canyon",
+      "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "date": "2026-12-17",
+      "source_type": "blog",
+      "summary": null,
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "与AI无关的小工具"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "date": "2026-12-17",
+      "source_type": "blog",
+      "summary": null,
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "自家工具的演示视频，沾边但分量轻"
+        }
+      ]
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "Feeling behind on AI? You're probably ahead",
+      "link": "https://www.youtube.com/shorts/0uwWzdWdaWg",
+      "date": "2026-12-17",
+      "source_type": "youtube",
+      "summary": "Greg Isenberg请Dan Shipper演示Skydive，这是一个你对它说话、它同时替你操作电脑的AI助手。他当场让它去找推文并写评论，可以直观感受这类电脑操作型agent现在到什么程度。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "演示AI代理操控电脑的实操视频，偏演示"
+        }
+      ]
+    },
+    {
       "person": "Greg Isenberg",
       "title": "Here's how Grok Bot runs my business",
       "link": "https://www.youtube.com/shorts/sQtye43eyTs",
       "date": "2026-12-17",
       "source_type": "youtube",
       "summary": "这是上一条Alex Finn演示Grok Bot的短视频版本，内容是同一个AI用例目录网站，一个月赚了约1800美元。想看的话直接看完整版即可。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -24,7 +194,7 @@
       "date": "2026-12-17",
       "source_type": "blog",
       "summary": "Latent Space盘点了2026年AI软件开发的五个大趋势，包括编程agent搬到后台云端运行、一个人同时指挥多个agent，以及公司开始管控越花越多的token成本。整体看下来，工程师的重心从写代码转向了规划、评审和评测。想快速了解这一年行业怎么变的，看这一篇就够。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -41,7 +211,7 @@
       "date": "2026-12-17",
       "source_type": "blog",
       "summary": "这期AINews报道谷歌发布专做网络安全的Gemini Titanium，能找漏洞、判断能否被利用、做授权渗透测试并提出补丁。谷歌称它在Chromium里发现了140个此前未知的漏洞。目前只对获批的合作方开放，普通人短期用不上。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -52,36 +222,19 @@
       ]
     },
     {
-      "person": "Simon Willison",
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "date": "2026-12-16",
+      "person": "Anthropic",
+      "title": "Progress on FlashProve: New features and improved efficiency",
+      "link": "https://www.anthropic.com/research/progress-on-flashprove",
+      "date": "2026-12-17",
       "source_type": "blog",
-      "summary": "这是Simon Willison的Datasette Advent第16天，介绍Datasette Enrichments，用来对表格逐行做地理编码、正则提取之类的批量处理。最新版支持了Datasette Agent，让agent帮你建议并配置这些处理。主要对用Datasette的人有用。",
+      "summary": "Anthropic更新了开源研究项目FlashProve，它能让AI服务商附上一份密码学证明，说明你收到的回复确实来自它承诺的那个模型。这次的更新让证明更快、更私密，还能证明安全检查真的跑过。门槛比较高，但想了解怎么验证“你用的模型是不是真的那个模型”可以扫一眼。",
       "is_new": true,
       "paywalled": false,
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "Datasette自己的小工具更新，按内容只算轻量"
-        }
-      ]
-    },
-    {
-      "person": "Simon Willison",
-      "title": "xkcd 3338: Internet Friends",
-      "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-      "date": "2026-12-16",
-      "source_type": "blog",
-      "summary": null,
-      "is_new": true,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "只是推荐一篇xkcd漫画"
+          "reason": "偏研究原型，需要密码学背景"
         }
       ]
     },
@@ -92,7 +245,7 @@
       "date": "2026-12-16",
       "source_type": "youtube",
       "summary": "Greg Isenberg请Alex Finn演示他让AI agent自己搭建、推广并持续改进一个AI用例目录网站。据说一个月赚了1800美元，他自己只花了很少时间。适合想看看一人公司加agent能做到什么程度的人，但数字偏自我展示。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -109,7 +262,7 @@
       "date": "2026-12-16",
       "source_type": "blog",
       "summary": "谷歌发布了Gemini Live 1和Gemini Live Duplex 1两款实时对话模型。Duplex能同时听、看、说，可以边想边接话，也能被随时打断，Live 1则支持70多种语言和2000多种声音，面向大规模语音助手。想知道语音AI接下来会怎么变，或者打算自己做语音应用，这篇值得点开。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -126,7 +279,7 @@
       "date": "2026-12-16",
       "source_type": "blog",
       "summary": "Paul Ford观察到ChatGPT、Claude这些聊天应用，明明只是“你说我答”，侧边栏和设置页却越塞越满。他拿早期网页和云服务做类比，说每一次软件革命都从极简承诺开始，最后都变成一堆让人记不住的名字。读完你会对“AI产品为什么越做越乱”有个很好懂的看法。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -473,23 +626,6 @@
           "track": "ai",
           "tier": "high",
           "reason": "前沿旗舰模型新发布，讲清了新能力、定价和可用范围"
-        }
-      ]
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Each Agent Department has 5 core parts",
-      "link": "https://www.youtube.com/shorts/Rtw0icZqKrI",
-      "date": "2026-12-10",
-      "source_type": "youtube",
-      "summary": "Greg Isenberg访谈Kenshi Arasaki，他靠三个人和一群AI agent，七个月把应用做到了8000万美元的年收入。他有九个跑在云服务器上的虚拟部门，通过Slack接收指令，从客服到专门负责新建部门的agent都有。重点看每个部门怎么靠反馈一步步获得自主权。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "创业案例访谈，偏娱乐和推广性质"
         }
       ]
     }
