@@ -1,13 +1,47 @@
 {
   "items": [
     {
+      "person": "Simon Willison",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "date": "2026-12-19",
+      "source_type": "blog",
+      "summary": null,
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己的Datasette项目介绍视频，仅顺带提到用Claude Code做转录页，AI占比很小"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Quoting Maciej Cegłowski",
+      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "date": "2026-12-19",
+      "source_type": "blog",
+      "summary": "Simon Willison引用了Maciej Cegłowski参加一场AI峰会后的观察。用AI写代码、处理数据的人，都认定AI是变革性的技术，而人文社科的人更倾向于觉得它只是炒作过头。两边很难对话，一说就像在居高临下或者像邪教徒，适合想理解这道认知鸿沟的人读。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "沾AI边的观点引述，偏宏观叙事，讲写代码用AI的人和只读文字的人对AI看法的分野"
+        }
+      ]
+    },
+    {
       "person": "Latent Space",
       "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
       "link": "https://latent.space/p/ainews-gpt-live-1-2/",
       "date": "2026-12-19",
       "source_type": "blog",
       "summary": "这期梳理了OpenAI、Google和Thinking Machines三家在几天内发布的实时语音视频模型。重点讲GPT-Live-1.2怎么一边看听说，一边把复杂任务交给后台模型去做，开发者还多了一个控制它多爱插话的设置。想跟上实时AI交互这条线，这篇是个好入口。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -24,7 +58,7 @@
       "date": "2026-12-18",
       "source_type": "youtube",
       "summary": "James Dickerson演示怎么把Grok Bot接上一个营销和销售工具，让它像一整个增长团队那样干活。偏案例演示，想看agent怎么用在营销上可以看看。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -35,64 +69,13 @@
       ]
     },
     {
-      "person": "Simon Willison",
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "date": "2026-12-18",
-      "source_type": "blog",
-      "summary": null,
-      "is_new": true,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的小工具版本更新或Datasette插件演示，与AI实操无关"
-        }
-      ]
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette-import-from-url 0.1a1",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "date": "2026-12-18",
-      "source_type": "blog",
-      "summary": null,
-      "is_new": true,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的小工具版本更新或Datasette插件演示，与AI实操无关"
-        }
-      ]
-    },
-    {
-      "person": "Simon Willison",
-      "title": "datasette-open-data-search 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "date": "2026-12-18",
-      "source_type": "blog",
-      "summary": null,
-      "is_new": true,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者自己维护的小工具版本更新或Datasette插件演示，与AI实操无关"
-        }
-      ]
-    },
-    {
       "person": "Greg Isenberg",
       "title": "Better cash flowing asset: real estate or micro businesses?",
       "link": "https://www.youtube.com/shorts/ZithiWI0IbM",
       "date": "2026-12-18",
       "source_type": "youtube",
       "summary": "Alex Finn展示他的agent自己搭建、推广并改进一个AI用例目录站，上个月赚了1800美元，他自己只花了大约25分钟。偏演示性质，想看agent怎么做小生意可以点开。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -126,7 +109,7 @@
       "date": "2026-12-18",
       "source_type": "blog",
       "summary": "吴恩达反对美国提出的TRACE法案，这个法案要求下载主流开源权重模型前先在平台上登记。他认为这拦不住真正的坏人，只会给正常使用和二次开发的人添麻烦。想了解开源模型的政策风向，可以看看。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -143,7 +126,7 @@
       "date": "2026-12-18",
       "source_type": "blog",
       "summary": "OpenAI看了Codex在做研究实验时自己拿的各种决定，发现它在最终回复里只讲了大约一半，研究员判断重要决定的正确率只有51%，跟瞎猜差不多。结论是用agent时要让它讲清关键选择，重要决定还得人来复核。用编程agent的人可以借鉴。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -177,7 +160,7 @@
       "date": "2026-12-18",
       "source_type": "blog",
       "summary": "Hugo在悉尼的AI工程师大会上，让27个人带着23个个人agent和一个共享agent一起运营一个组织。上午结束时，这个组织已经在自己做工具了，比如两个agent发现撞了同一个活，其中一个几秒就换了任务。想看多人加agent协作在真实场景里长什么样，可以读读。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -228,7 +211,7 @@
       "date": "2026-12-18",
       "source_type": "blog",
       "summary": "Anthropic宣布从下一个Opus模型开始，会拦住用Claude做大模型预训练研究的用法，同时调整训练，让新模型在这类研发上的进步放慢。非大模型的机器学习和普通编程不受影响，被拦时用户可以退回旧模型继续。如果你的工作会碰到模型训练，这条会直接影响你的用法。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -517,7 +500,7 @@
       "date": "2026-12-15",
       "source_type": "blog",
       "summary": "这期周刊讲当整个公司和各自的AI agent都能直接调用公司知识时，工作会变成什么样。里面有悉尼大会上让一屋子人带着agent一起运营一个组织的实验，也有一位工程师用编程agent做Kubernetes的体会。它也顺带推广了即将开的免费课和工作坊。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -643,23 +626,6 @@
           "track": "ai",
           "tier": "high",
           "reason": "前沿模型新发布后的一手实测，讲清楚能力和做法"
-        }
-      ]
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "How to prompt GPT-6.3 Astra",
-      "link": "https://www.youtube.com/shorts/XJZS1CBMNjE",
-      "date": "2026-12-12",
-      "source_type": "youtube",
-      "summary": "Greg和Alex Finn在GPT-6.3 Astra发布三小时后聊了上手感受，Alex认为它是目前最强的模型。他们演示了它自己生成概念图再做游戏的能力，也讲了怎么像请教高手一样向它提问，以及持续工作模式能让它一直干到任务完成。想快速了解新模型的用法和创作者的第一反应，可以点开看看。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "GPT-6.3 Astra发布当天的上手访谈，偏创作者推广和演示性质，有提示词思路但信息较轻"
         }
       ]
     }
