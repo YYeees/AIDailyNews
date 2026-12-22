@@ -1,13 +1,115 @@
 {
   "items": [
     {
+      "person": "Simon Willison",
+      "title": "Quoting Artificial Analysis",
+      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "date": "2026-12-21",
+      "source_type": "blog",
+      "summary": null,
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "与Simon Willison和Latent Space的发布报道重复，择一看即可"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "date": "2026-12-21",
+      "source_type": "blog",
+      "summary": "Simon Willison评述新发布的Claude Opus 5.6和Sonnet 5.6，价格不变但能力明显提升。他也讲了Anthropic禁止用新模型做预训练研究引发的反弹，以及自己让它做动画和视频的实测。想一篇看懂这次发布和争议，读它就够。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "新模型发布的一手评述，讲清价格能力、预训练限制争议和实际试用"
+        }
+      ]
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "how to use github with AI agents",
+      "link": "https://www.youtube.com/watch?v=JUw0z5xuh14",
+      "date": "2026-12-21",
+      "source_type": "youtube",
+      "summary": "这期视频教不写代码的人怎么用GitHub配合AI agent，从看懂仓库页面讲到交给Claude检查质量和安全。主持人还推荐了几个常用仓库。如果身边有人想入门，可以拿它当材料。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "面向非工程师的GitHub加agent入门教程视频，含推广"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "date": "2026-12-21",
+      "source_type": "blog",
+      "summary": null,
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "作者自己维护的小工具介绍，与AI无关"
+        }
+      ]
+    },
+    {
+      "person": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "link": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "date": "2026-12-21",
+      "source_type": "blog",
+      "summary": "YC合伙人聊编程agent怎样改变创业公司和YC自己，他们今年写的代码远超过去近二十年的总和。里面还谈到下一个大市场是给agent用的软件，以及大家太执着于护城河。想感受一线创业圈现在的节奏，可以看看。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "创业与编程agent如何改变软件公司的访谈，偏行业叙事"
+        }
+      ]
+    },
+    {
+      "person": "Ethan Mollick",
+      "title": "Machines I Built in My Sleep",
+      "link": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "date": "2026-12-21",
+      "source_type": "blog",
+      "summary": "Mollick用一周时间让新模型做游戏、拍电影、写论文，重点看AI自己做了多少决定。其中一项研究让AI尝试各行业能在电脑上完成的任务，约一半成果可直接使用，但评分的也是AI。它提醒你现在值得拿一件懂行的大事去试。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "用大量亲手实验展示新一代模型能力跃迁，通俗且扎实"
+        }
+      ]
+    },
+    {
       "person": "Latent Space",
       "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
       "link": "https://latent.space/p/yc-ai/",
       "date": "2026-12-21",
       "source_type": "blog",
       "summary": "这期播客请YC合伙人Jared Friedman讲YC自己怎么被AI重塑。比如YC内部代码量涨到了400多万行，大部分合伙人又开始亲手写代码了。想知道AI时代创业公司的节奏变成什么样，可以听听。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -24,7 +126,7 @@
       "date": "2026-12-21",
       "source_type": "blog",
       "summary": "OpenAI用做3D世界的模型GPT-Ada，两周做出了两个可玩的游戏原型，一个是还原电影岛屿的CRITTERZ，一个是从零做的Bite Size Town。比如一个要美术花一周的木鸭子碎裂模型，它大约四小时就做完了。想看AI怎么进入游戏制作流程可以点开，不过目前只对少数机构开放。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -41,7 +143,7 @@
       "date": "2026-12-21",
       "source_type": "blog",
       "summary": "Anthropic发布了第二版Claude宪法，也就是一份写明他们希望Claude有什么品格、怎么做事的文件。改动主要是把原来的说法讲得更清楚，并补上Claude和其他AI agent一起干活时该怎么办。官方说日常表现不会有大变化，想知道Claude行为准则背后思路的人可以读。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -58,7 +160,7 @@
       "date": "2026-12-21",
       "source_type": "blog",
       "summary": "Anthropic公开了两份技术报告，讲他们怎么训练模型变得安全、听话、诚实。第一份梳理了预训练、监督微调和强化学习三个阶段各自做了什么干预，也提到有些老方法已经被换掉。想看大模型公司内部怎么做对齐的人值得翻一翻，不过读起来有一定门槛。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -69,19 +171,53 @@
       ]
     },
     {
-      "person": "Simon Willison",
-      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
-      "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-      "date": "2026-12-20",
+      "person": "OpenAI",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "date": "2026-12-21",
       "source_type": "blog",
-      "summary": null,
+      "summary": "OpenAI发布专做网络安全的模型GPT-6.2 Cyber，能自己找软件漏洞、写利用代码，再打好补丁。它还能直接分析编译后的程序和固件，目前只向部分客户开放。想了解AI在安全攻防上走到哪一步，可以点开看看。",
       "is_new": true,
       "paywalled": false,
       "tracks": [
         {
           "track": "ai",
           "tier": "medium",
-          "reason": "作者自己的小工具发布，与AI无关"
+          "reason": "前沿安全模型发布，但偏专业安全领域且以厂商成绩为主"
+        }
+      ]
+    },
+    {
+      "person": "Anthropic",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "date": "2026-12-21",
+      "source_type": "blog",
+      "summary": "Anthropic试行了一条给AI自我改进限速的规定，新模型训练完后14天内只能做安全工作，不能拿来研发更强的模型。这次试点里，违规使用很少，多半是无心之失。想知道让AI发展慢一点在实际操作中怎么做、难在哪，这篇讲得很具体。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "前沿实验室新模型延迟用于能力研究的政策实践，偏宏观治理"
+        }
+      ]
+    },
+    {
+      "person": "Anthropic",
+      "title": "How AI is changing AI research",
+      "link": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "date": "2026-12-21",
+      "source_type": "blog",
+      "summary": "Anthropic公开内部数据，讲AI怎样改变他们自己的研究工作，研究员越来越像agent的主管。目标清楚的活大多交给AI了，目标模糊、要做决定的事仍主要靠人。想判断哪类工作最先被接手，这是一份难得的一手材料。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "一手内部数据说明AI agent如何改变研究工作，讲清趋势且门槛不高"
         }
       ]
     },
@@ -92,7 +228,7 @@
       "date": "2026-12-20",
       "source_type": "podcast",
       "summary": "Lex Fridman这一期请来Claude Code的创造者Boris Cherny，和负责Claude平台工程的Katelyn Lesse，聊Anthropic、AI agent和编程的未来。两位都是一线做产品的人，话题会落在写代码这件事接下来怎么变。想了解Claude Code是怎么被做出来的，可以挑着听。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -490,159 +626,6 @@
           "track": "ai",
           "tier": "medium",
           "reason": "agent操作物理设备的标准，偏行业动态"
-        }
-      ]
-    },
-    {
-      "person": "Google",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "date": "2026-12-15",
-      "source_type": "blog",
-      "summary": "Google DeepMind发布音乐模型Lyria 4，思路是当录音室里的搭档，而不是一键出歌。它会先列出带时间点的歌曲计划，你可以拿自己哼的旋律或鼓点当起点，也能只改其中一段或替换某个乐器。目前已在Flow Music和Gemini API上可用，想看AI怎么参与创作可以点开。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "新模型发布，但音乐生成偏创作领域，与日常AI实操关联较弱"
-        }
-      ]
-    },
-    {
-      "person": "OpenAI",
-      "title": "Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "date": "2026-12-15",
-      "source_type": "blog",
-      "summary": "OpenAI用GPT-6 Cyber去评估一个NGINX的HTTP/2漏洞，让模型根据目标机器的实时状态现场调整攻击方式，而不是照固定脚本打。在高负载测试服务器上，传统脚本每次都失败，模型驱动的做法每次都成功。作者的结论是，评估漏洞危害要把AI辅助测试算进去，有些漏洞可能比评分显示的更危险。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "需要安全研究背景才看得懂的前沿案例，超出当前水平"
-        }
-      ]
-    },
-    {
-      "person": "Google",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "link": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "date": "2026-12-15",
-      "source_type": "blog",
-      "summary": "Google DeepMind介绍科学家用Gemini 4在Antigravity这个agent平台上做研究，涵盖量子物理证明、蛋白质结构预测、酶设计和加速开源仿真软件。亮点是结果都能被验证，比如证明用Lean 4形式化检查过，酶做了实验室测试，代码改动被合并。想看agent在真实科研里能干到什么程度，可以点开。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "前沿模型在科研场景的案例汇总，偏宣传叙事，普通使用者可操作信息少"
-        }
-      ]
-    },
-    {
-      "person": "Google",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "date": "2026-12-15",
-      "source_type": "blog",
-      "summary": "Google推出Gemini Decision 2，它不生成文字，而是读入文本、图片或视频后，一次性给出各个选项的概率分数。延迟只有一百多毫秒，适合做内容审核、请求路由和搜索重排序这类判断题。官方数据还没有独立验证，做应用的工程师可以留意一下。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "新模型发布，但面向开发者，偏技术"
-        }
-      ]
-    },
-    {
-      "person": "Hugo Bowne-Anderson",
-      "title": "What happens when everyone can talk to the company?",
-      "link": "https://hugobowne.substack.com/p/what-happens-when-everyone-can-talk",
-      "date": "2026-12-15",
-      "source_type": "blog",
-      "summary": "这期周刊讲当整个公司和各自的AI agent都能直接调用公司知识时，工作会变成什么样。里面有悉尼大会上让一屋子人带着agent一起运营一个组织的实验，也有一位工程师用编程agent做Kubernetes的体会。它也顺带推广了即将开的免费课和工作坊。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Hugo周刊，聊多人加agent组织，含工作坊推广"
-        }
-      ]
-    },
-    {
-      "person": "Anthropic",
-      "title": "Anthropic Economic Index report: Undercurrents",
-      "link": "https://www.anthropic.com/research/economic-index-december-2026-report",
-      "date": "2026-12-15",
-      "source_type": "blog",
-      "summary": "Anthropic发布了新一期经济指数报告，看AI对就业和生产率到底有什么影响。目前AI暴露度高的美国行业生产率涨得更快，但失业和工资还没看出明显变化，倒是职业规划和具体工作内容在变。想了解AI对工作的真实冲击，可以翻翻这份。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AI对劳动力影响的宏观研究报告，偏宏观叙事"
-        }
-      ]
-    },
-    {
-      "person": "Anthropic",
-      "title": "Disrupting a deceptive recruitment operation",
-      "link": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "date": "2026-12-15",
-      "source_type": "blog",
-      "summary": "Anthropic、OpenAI和Meta联合披露了一个俄罗斯背景的团伙，用Claude帮忙写话术，骗低收入国家的求职者去给俄军干活。报告讲了团伙怎么拉人、怎么收钱、怎么躲检测，还有Anthropic是怎么发现并封号的。想了解AI被滥用的真实样子，这篇是一手材料。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "Anthropic披露Claude被滥用于欺骗性招募的案例，偏安全通报，对日常用AI帮助有限"
-        }
-      ]
-    },
-    {
-      "person": "Anthropic",
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "date": "2026-12-15",
-      "source_type": "blog",
-      "summary": "Anthropic提出七条政策原则，主张立法要求前沿AI公司在内部嵌入独立评估方，并且给他们接近内部安全人员的权限。评估报告要公开，政府也要能据此采取行动。想了解AI安全监管大致往哪走的话，这篇可以扫一眼。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AI安全政策主张，偏宏观叙事"
-        }
-      ]
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
-      "link": "https://www.youtube.com/watch?v=-TKvXpmISKE",
-      "date": "2026-12-14",
-      "source_type": "youtube",
-      "summary": null,
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "AI创业访谈，偏商业叙事和推广，实操信息有限"
         }
       ]
     }
