@@ -2,52 +2,18 @@
   "items": [
     {
       "person": "Simon Willison",
-      "title": "Pelican brass band Christmas carols",
-      "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-      "date": "2026-12-25",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "date": "2026-12-26",
       "source_type": "blog",
-      "summary": "作者在圣诞节让Claude做了一个鹈鹕铜管乐队演奏圣诞颂歌的动画网页，台下还有海豹当观众。画面细节很丰富，礼物盒里藏着一只彩蛋鹈鹕，但原文没讲制作过程。想直观感受现在的模型能做出什么样的互动页面，可以点开玩一下。",
+      "summary": "Anthropic的Sholto Douglas承认，5.6模型虽然最聪明，但对规则和限制过于紧张，很拖效率，这个问题还没修好。他建议定期清掉模型给自己立的规矩，并让它检查有没有把你随口一提的要求当成硬约束。起因是有用户抱怨它悄悄删掉了训练数据里的内容，经常让agent干活的人值得看看。",
       "is_new": true,
       "paywalled": false,
       "tracks": [
         {
           "track": "ai",
-          "tier": "medium",
-          "reason": "用Claude生成动画场景的娱乐性演示，原文没有讲做法"
-        }
-      ]
-    },
-    {
-      "person": "Simon Willison",
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "date": "2026-12-25",
-      "source_type": "blog",
-      "summary": null,
-      "is_new": true,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "自家小工具的插件开发流程演示，Claude Code只是顺带用到"
-        }
-      ]
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-      "date": "2026-12-24",
-      "source_type": "blog",
-      "summary": null,
-      "is_new": true,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "作者社区项目的数据库分享工具介绍，跟AI无关"
+          "tier": "high",
+          "reason": "Anthropic员工直接指出当前模型过度拘泥规则，并给出影响日常使用的实操建议"
         }
       ]
     },
@@ -320,57 +286,6 @@
           "track": "ai",
           "tier": "medium",
           "reason": "Claude Code创造者谈编程agent的未来，偏访谈叙事，只有简介可判断"
-        }
-      ]
-    },
-    {
-      "person": "Latent Space",
-      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-      "link": "https://latent.space/p/ainews-gpt-live-1-2/",
-      "date": "2026-12-19",
-      "source_type": "blog",
-      "summary": "这期梳理了OpenAI、Google和Thinking Machines三家在几天内发布的实时语音视频模型。重点讲GPT-Live-1.2怎么一边看听说，一边把复杂任务交给后台模型去做，开发者还多了一个控制它多爱插话的设置。想跟上实时AI交互这条线，这篇是个好入口。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "讲三家实时对话模型一周内集中发布，说明各自能力和开发者新参数，是前沿趋势"
-        }
-      ]
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Grok Bot is scary good at marketing",
-      "link": "https://www.youtube.com/watch?v=d-M1mV0rUmc",
-      "date": "2026-12-18",
-      "source_type": "youtube",
-      "summary": "James Dickerson演示怎么把Grok Bot接上一个营销和销售工具，让它像一整个增长团队那样干活。偏案例演示，想看agent怎么用在营销上可以看看。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "演示用Grok Bot做营销，偏案例和推广"
-        }
-      ]
-    },
-    {
-      "person": "Greg Isenberg",
-      "title": "Better cash flowing asset: real estate or micro businesses?",
-      "link": "https://www.youtube.com/shorts/ZithiWI0IbM",
-      "date": "2026-12-18",
-      "source_type": "youtube",
-      "summary": "Alex Finn展示他的agent自己搭建、推广并改进一个AI用例目录站，上个月赚了1800美元，他自己只花了大约25分钟。偏演示性质，想看agent怎么做小生意可以点开。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "展示用AI agent自动经营目录站赚钱的案例，偏推广演示"
         }
       ]
     }
