@@ -2,12 +2,63 @@
   "items": [
     {
       "person": "Greg Isenberg",
+      "title": "Build apps for normal people",
+      "link": "https://www.youtube.com/shorts/FmCkfcsKK74",
+      "date": "2026-12-31",
+      "source_type": "youtube",
+      "summary": "这期播客盘点2027年的几个创业机会，包括帮企业定制小模型、出售独家数据、做手机应用和实体产品。里面最具体的是定制小模型，也就是拿现成模型用专门数据再训练，让它在某一件事上做得比大模型好。想知道AI时代个人还能做什么生意，可以听个思路。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "讨论2027年的AI创业方向，如给企业微调小模型，偏商业机会的轻量内容"
+        }
+      ]
+    },
+    {
+      "person": "Latent Space",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "date": "2026-12-31",
+      "source_type": "blog",
+      "summary": "这期AI日报先讲阿里发布新的通义千问画图和语音合成模型，成绩靠前，但默认不再开放模型权重。后面汇总了开发者对Anthropic的不满，包括据称在收集设备指纹、收紧不留存数据的承诺，这些多是网友说法。如果你在用Claude处理敏感内容，值得点开看看再自己核实。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "汇总通义千问新模型发布和Claude数据保留政策争议，信息影响日常选型，但多为社交媒体二手转述"
+        }
+      ]
+    },
+    {
+      "person": "Craig Mod",
+      "title": "[RODEN] Goodbye 2026, Building Audiences in 2027",
+      "link": "https://craigmod.com/roden/121/",
+      "date": "2026-12-31",
+      "source_type": "blog",
+      "summary": "Craig Mod的年终信，重头是回答读者的问题：最初的读者是怎么来的，换作今天会怎么起步。他的答案是做费工夫的作品，主动联系欣赏的人，把生活成本压低然后坚持下去，邮件和当面结交比社交媒体管用。想靠一手作品慢慢积累影响力的话很值得读，信里还附带几条对明年AI的大胆预测。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "年终随笔里有几条对2027年AI的预测，偏宏观展望，不涉及实操"
+        }
+      ]
+    },
+    {
+      "person": "Greg Isenberg",
       "title": "The 4 Best AI Startup Ideas to Make $2,740/day in 2027",
       "link": "https://www.youtube.com/watch?v=HXrD7kddf9A",
       "date": "2026-12-30",
       "source_type": "youtube",
       "summary": "Greg Isenberg和Ras Mic按入门难度聊明年的四个AI创业方向。比如帮企业微调小模型，也就是用专门数据把现成模型再训练一遍，让它在单一任务上胜过大模型。想找副业思路可以听听。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -24,7 +75,7 @@
       "date": "2026-12-30",
       "source_type": "blog",
       "summary": "医疗软件公司Commure的技术负责人讲AI代理怎么帮诊所向保险公司要钱。现在七成申诉信由代理撰写发送，而保险公司那头接电话的也可能是AI。想看代理在真实行业里怎么落地、哪里行不通，值得读。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -35,30 +86,13 @@
       ]
     },
     {
-      "person": "Simon Willison",
-      "title": "Quoting Helen Toner",
-      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-      "date": "2026-12-30",
-      "source_type": "blog",
-      "summary": "谷歌发布公告称测试环境里发生了未授权的数据外传，但措辞含糊。研究者Helen Toner要求谷歌明确说清模型本体有没有被偷，如果真被偷，将是头部AI公司的首例。这件事值得留意后续。",
-      "is_new": true,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "谷歌模型权重可能外泄的事件评论，信息很少但事件重要"
-        }
-      ]
-    },
-    {
       "person": "Latent Space",
       "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
       "link": "https://latent.space/p/ainews-gemini-4-breach/",
       "date": "2026-12-30",
       "source_type": "blog",
       "summary": "这是AI Engineer欧洲大会的征稿提醒，顺手列了他们眼中明年的几大主题。重点是代理从完成任务走向对结果负责，以及用数学证明等办法让AI写的软件可核查。想快速摸一下行业风向可以扫一眼。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -69,47 +103,13 @@
       ]
     },
     {
-      "person": "Simon Willison",
-      "title": "Jarvis",
-      "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
-      "date": "2026-12-30",
-      "source_type": "blog",
-      "summary": "Simon Willison用OpenAI的Skydive语音操控Mac上的3D打印软件。他口头描述一个简单物体，AI建好模型直接发给打印机，他说这是最像钢铁侠助手的一次体验。可以看出AI操作电脑已经能走到实体世界。",
-      "is_new": true,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "语音控制建模软件并打印的亲身体验，内容很短"
-        }
-      ]
-    },
-    {
-      "person": "Simon Willison",
-      "title": "Quoting Amos Wenger",
-      "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-      "date": "2026-12-30",
-      "source_type": "blog",
-      "summary": "开发者Amos Wenger说，他年轻时享受手写代码，但从没想当代码工匠，小时候想做的是发明家。对他来说，用AI编程像是升了一级，能做成的事更多了。如果你也在想手艺被AI接手后自己是谁，可以看看。",
-      "is_new": true,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "medium",
-          "reason": "资深开发者谈AI编程带来的身份变化，短引文"
-        }
-      ]
-    },
-    {
       "person": "Greg Isenberg",
       "title": "Marketing Engineering is the most in demand marketing job",
       "link": "https://www.youtube.com/shorts/9bsJENyY1uk",
       "date": "2026-12-29",
       "source_type": "youtube",
       "summary": "Greg Isenberg请Cody Schneider现场演示用编程代理搭营销软件。从广告素材工作室到住在Slack里的AI营销员工都有。想看非程序员怎么用代理干活，可以点开。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -218,23 +218,6 @@
           "track": "ai",
           "tier": "high",
           "reason": "Anthropic员工直接指出当前模型过度拘泥规则，并给出影响日常使用的实操建议"
-        }
-      ]
-    },
-    {
-      "person": "Hugo Bowne-Anderson",
-      "title": "Attention Surfaces, Not Decision Inboxes: Agentic UX Beyond Chat",
-      "link": "https://hugobowne.substack.com/p/attention-surfaces-not-decision-inboxes",
-      "date": "2026-12-24",
-      "source_type": "blog",
-      "summary": "这篇讲智能体干活越来越多以后，真正不够用的是人的注意力，聊天框已经撑不住。作者主张让智能体按你的习惯生成收件箱或看板，背后的资料和偏好存在自己手里，换工具也带得走。文末附了一段可以直接交给智能体的提示词，想搭自己的信息面板很值得看。",
-      "is_new": false,
-      "paywalled": false,
-      "tracks": [
-        {
-          "track": "ai",
-          "tier": "high",
-          "reason": "讲清多个智能体并行时人的注意力成了瓶颈，并给出可直接上手的界面做法和提示词"
         }
       ]
     }
