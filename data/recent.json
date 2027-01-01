@@ -1,13 +1,149 @@
 {
   "items": [
     {
+      "person": "Latent Space",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "link": "https://latent.space/p/ainews-grok-5/",
+      "date": "2027-01-01",
+      "source_type": "blog",
+      "summary": "AINews详细梳理了Grok 5发布后的各项榜单成绩，它在不少任务上追回到了前沿水平。文章还提到Anthropic限制新模型协助训练类研究引发争议，让不设限成了竞品卖点。和Simon Willison那篇讲的是同一件事，想看成绩细节再点。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "与Grok 5发布重复，择一看即可，侧重榜单成绩"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Quoting Ben Collins",
+      "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "date": "2027-01-01",
+      "source_type": "blog",
+      "summary": "Simon Willison转引了Ben Collins的一个新年决心：被什么作品打动了，就认真告诉作者。很多人以为创作者天天被夸，其实不然，一句真诚的话可能让对方继续做下去。新年第一天读很合适，也是个马上能做的小动作。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "与AI无关"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "unkernel",
+      "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "date": "2026-12-31",
+      "source_type": "blog",
+      "summary": null,
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "浏览器里运行Linux内核的开源项目，主题是沙箱技术，与AI关系弱"
+        }
+      ]
+    },
+    {
+      "person": "Simon Willison",
+      "title": "Grok 5 and River-1-Base",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "date": "2026-12-31",
+      "source_type": "blog",
+      "summary": "2026年最后一天，两家实验室赶着发了新模型，一个是Grok 5，一个是新公司River的开放权重模型。第三方评测把Grok 5排到第一梯队附近，但还略落后于最好的OpenAI和Anthropic模型。想快速知道年底模型格局有什么变化，这篇短而清楚。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "high",
+          "reason": "两个前沿模型新发布，讲清参数与定位，并附亲手测试"
+        }
+      ]
+    },
+    {
+      "person": "Lex Fridman",
+      "title": "#508 – AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy",
+      "link": "https://lexfridman.com/bruce-schneier/?utm_source=rss&utm_medium=rss&utm_campaign=bruce-schneier",
+      "date": "2026-12-31",
+      "source_type": "podcast",
+      "summary": "Lex Fridman请来密码学家Bruce Schneier，聊AI会不会攻破加密、怎样改变黑客攻防和大规模监控。节目后段还谈到密码习惯、社会系统被钻空子，以及人到底特别在哪。想从安全老手那里理解AI带来的风险，值得按章节挑着听。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "资深密码学家谈AI对安全与隐私的冲击，偏宏观访谈"
+        }
+      ]
+    },
+    {
+      "person": "Latent Space",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "link": "https://latent.space/p/2026-recap/",
+      "date": "2026-12-31",
+      "source_type": "blog",
+      "summary": "Latent Space主播swyx做年终回顾，反过来接受Gergely Orosz采访，聊自己怎么创造运气、把AI工程师这个叫法做起来。后半段盘点了这一年最受欢迎的节目和文章。想看一个人怎么靠公开分享打开局面，可以挑前半段。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "AI播客年终回顾与个人成长故事，偏社区叙事"
+        }
+      ]
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "Sell local AI to businesses",
+      "link": "https://www.youtube.com/shorts/LMwuGYBamsE",
+      "date": "2026-12-31",
+      "source_type": "youtube",
+      "summary": "这期从创业角度聊怎么把本地运行的AI卖给企业，比如给不能用大公司模型的律所单独训练一个。对方的数据不用出门，还能按月收维护费。想知道AI落地能怎么赚钱，可以看个大概。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "创业向短视频，谈给企业部署本地AI，与同期数据生意一条重复度高，偏轻量"
+        }
+      ]
+    },
+    {
+      "person": "Greg Isenberg",
+      "title": "Start a data brokering businesses",
+      "link": "https://www.youtube.com/shorts/RvuCK8t9o7Y",
+      "date": "2026-12-31",
+      "source_type": "youtube",
+      "summary": "两位主持人按入行门槛盘点2027年的几个创业方向，包括帮企业微调小模型、出售行业专有数据和做手机应用。里面提到一个小模型针对单一任务反复调几轮，可以做到比大模型更合适。想找AI创业思路的话值得翻一下，但偏泛泛而谈。",
+      "is_new": true,
+      "paywalled": false,
+      "tracks": [
+        {
+          "track": "ai",
+          "tier": "medium",
+          "reason": "创业向短视频，谈小模型微调和卖专有数据的机会，偏轻量推广"
+        }
+      ]
+    },
+    {
       "person": "Greg Isenberg",
       "title": "Build apps for normal people",
       "link": "https://www.youtube.com/shorts/FmCkfcsKK74",
       "date": "2026-12-31",
       "source_type": "youtube",
       "summary": "这期播客盘点2027年的几个创业机会，包括帮企业定制小模型、出售独家数据、做手机应用和实体产品。里面最具体的是定制小模型，也就是拿现成模型用专门数据再训练，让它在某一件事上做得比大模型好。想知道AI时代个人还能做什么生意，可以听个思路。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -24,7 +160,7 @@
       "date": "2026-12-31",
       "source_type": "blog",
       "summary": "这期AI日报先讲阿里发布新的通义千问画图和语音合成模型，成绩靠前，但默认不再开放模型权重。后面汇总了开发者对Anthropic的不满，包括据称在收集设备指纹、收紧不留存数据的承诺，这些多是网友说法。如果你在用Claude处理敏感内容，值得点开看看再自己核实。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
@@ -41,7 +177,7 @@
       "date": "2026-12-31",
       "source_type": "blog",
       "summary": "Craig Mod的年终信，重头是回答读者的问题：最初的读者是怎么来的，换作今天会怎么起步。他的答案是做费工夫的作品，主动联系欣赏的人，把生活成本压低然后坚持下去，邮件和当面结交比社交媒体管用。想靠一手作品慢慢积累影响力的话很值得读，信里还附带几条对明年AI的大胆预测。",
-      "is_new": true,
+      "is_new": false,
       "paywalled": false,
       "tracks": [
         {
